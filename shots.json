@@ -1,0 +1,34 @@
+[
+ {
+  "file": "1-overview.jpg",
+  "path": "#/overview",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ {
+  "file": "2-economy.jpg",
+  "path": "#/economy?mode=world",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ {
+  "file": "3-people.jpg",
+  "path": "#/people",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ {
+  "file": "4-phone.jpg",
+  "path": "#/overview",
+  "viewport": {
+   "width": 480,
+   "height": 854
+  }
+ }
+]
